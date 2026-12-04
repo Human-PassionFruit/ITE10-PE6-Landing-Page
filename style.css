@@ -66,6 +66,11 @@ nav a {
     flex: 1;
 }
 
+.christmas-image img {
+    max-width: 100%;
+    height: auto;
+}
+
 .Christmas a,
 .start-wishlist a {
     color: #F5EBD5;
@@ -90,6 +95,8 @@ nav a {
 
 .card img {
     width: 100%;
+    max-width: 100%;
+    height: auto;
 }
 
 .quote {
@@ -123,4 +130,63 @@ a.button {
     border-radius: 8px;
     text-decoration: none;
     font-weight: 700;
+}
+
+@media (max-width: 768px) {
+    header {
+        padding: 20px;
+    }
+
+    .header-content {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .Christmas {
+        padding: 40px 20px;
+    }
+
+    .Christmas-call {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .christmas-image img {
+        width: 100%;
+        max-width: 500px;
+        height: auto;
+    }
+
+    .wishlist {
+        padding: 40px 20px;
+    }
+
+    .info-cards {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 400px;
+    }
+
+    .quote {
+        padding: 30px 20px;
+    }
+
+    .start-wishlist {
+        padding: 40px 20px;
+    }
+
+    .cta-content {
+        flex-direction: column;
+        text-align: center;
+    }
 }
